@@ -3,7 +3,6 @@ https://programmingelectronics.com/kit-on-a-shield-for-arduino/
 * Analog 00 = POT01
 * Analog 02 = Light Dependent Resistor (LDR)
 * Analog 03 = Piezo Buzzer
-* Analog 04 = LM34 Temperature Sensor / I2C SDA
 * Analog 04 = LM34 Temperature Sensor / I2C SDA   VOUT = 10mV/°F x T°F
 * Analog 05 = I2C SCL
 
